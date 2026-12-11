@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "my-agent",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "$env:ANTHROPIC_API_KEY = [Environment]::GetEnvironmentVariable('ANTHROPIC_API_KEY', 'User'); & '.\\venv\\Scripts\\python.exe' -m streamlit run app.py --server.port 8501 --server.headless true"
+      ],
+      "port": 8501
+    }
+  ]
+}

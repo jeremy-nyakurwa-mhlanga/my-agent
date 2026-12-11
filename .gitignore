@@ -1,0 +1,27 @@
+# ALLOW-LIST: Git ignores everything in this folder except the files named below.
+# This keeps personal data out of the history by default: my-files, sign-ins (*.dpapi, token*.json),
+# browser profiles, memory, logs, CVs, letters and PDFs are never saved, even if new ones appear.
+# Only add a line here for code or settings that hold no personal data and no secrets.
+
+*
+!.gitignore
+
+# The agent's code
+!*.py
+
+# The public build log. The full working log (project_log.md) holds personal details and stays on this PC
+!BUILD_LOG.md
+# The public description of the project (no personal data)
+!README.md
+
+# App settings (no keys inside: the API key is read from Windows' environment)
+!.streamlit/
+!.streamlit/config.toml
+!.claude/
+!.claude/launch.json
+
+# Never, even if a rule above would allow it
+__pycache__/
+venv/
+my-files/
+browser_profile*/

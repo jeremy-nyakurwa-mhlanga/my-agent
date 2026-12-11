@@ -1,0 +1,9 @@
+# Security: the app only accepts connections from this PC. Without this line Streamlit listens on every
+# network address, so anyone on the same Wi-Fi could open the agent (found 17 November 2026, Phase 36).
+[server]
+address = "localhost"
+headless = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
